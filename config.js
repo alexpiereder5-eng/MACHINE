@@ -1,3 +1,4 @@
-// Nur öffentliche Supabase-URL und Publishable-/Anon-Key eintragen.
-// Niemals service_role, sb_secret_ oder ein Datenbankpasswort verwenden.
-window.MACHINE_CONFIG = { SUPABASE_URL: '', SUPABASE_PUBLIC_KEY: '' };
+window.MACHINE_CONFIG = {
+  SUPABASE_URL: "https://fmaeryncnqvlnqbxmdts.supabase.co",
+  SUPABASE_PUBLIC_KEY: "sb_publishable_oxlNnNso15F43st014kgEQ_3Nk6av8P"
+};
